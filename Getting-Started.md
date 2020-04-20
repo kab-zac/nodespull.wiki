@@ -1,6 +1,3 @@
-# Getting Started
-
-
 ## 1) Initialize your nodespull app
 ```
 node <rootFile> init
