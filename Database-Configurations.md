@@ -43,7 +43,7 @@ node <rootFile>.js run
 Voila! You're all set! 
 
 ## Other Resources
-* [Setting up your data model](https://github.com/kab-zac/nodespull/blob/master/Pending)
+* [Setting up your data model](https://github.com/kab-zac/nodespull/wiki/Data-Model)
 * [Table relations](https://github.com/kab-zac/nodespull/blob/master/Pending)
 
 
